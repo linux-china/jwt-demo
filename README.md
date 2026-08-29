@@ -78,6 +78,16 @@ Or you can use [simple JSON Web Key generator](https://mkjwk.org/) to generate E
 
 [Paseto](https://paseto.io) (Platform-Agnostic SEcurity TOkens) is a specification and reference implementation for secure stateless tokens.
 
+With Paseto, your options are `version` and a `purpose`. There are two possible values for purpose:
+
+* local -- shared-key encryption (symmetric-key, AEAD)
+* public -- public-key digital signatures (asymmetric-key)
+
+Version 2/4:
+
+* local: XChaCha20-Poly1305
+* public: Ed25519
+
 # References
 
 * JWT: https://jwt.io/
