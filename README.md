@@ -72,7 +72,11 @@ Or you can use [simple JSON Web Key generator](https://mkjwk.org/) to generate E
 
 ### Attention
 
-* anonymous for actuator and white urls list
+* anonymous for actuator and white URLs list
+
+# PASETO
+
+[Paseto](https://paseto.io) (Platform-Agnostic SEcurity TOkens) is a specification and reference implementation for secure stateless tokens.
 
 # References
 
