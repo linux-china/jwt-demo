@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.1</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
@@ -27,7 +27,7 @@
         <dependency>
             <groupId>org.bouncycastle</groupId>
             <artifactId>bcprov-jdk18on</artifactId>
-            <version>1.85.2</version>
+            <version>1.87</version>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -48,22 +48,22 @@
         <dependency>
             <groupId>com.auth0</groupId>
             <artifactId>java-jwt</artifactId>
-            <version>4.6.0</version>
+            <version>4.6.2</version>
         </dependency>
         <dependency>
             <groupId>com.auth0</groupId>
             <artifactId>jwks-rsa</artifactId>
-            <version>0.24.1</version>
+            <version>0.24.2</version>
         </dependency>
         <dependency>
             <groupId>com.nimbusds</groupId>
             <artifactId>nimbus-jose-jwt</artifactId>
-            <version>10.9.1</version>
+            <version>10.11.1</version>
         </dependency>
         <dependency>
             <groupId>io.github.nbaars</groupId>
             <artifactId>paseto4j-version4</artifactId>
-            <version>2024.3</version>
+            <version>2026.2</version>
         </dependency>
         <dependency>
             <groupId>commons-io</groupId>
