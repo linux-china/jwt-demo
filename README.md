@@ -91,6 +91,7 @@ Version 2/4:
 # References
 
 * JWT: https://jwt.io/
+* JOSE with Java: Implementing Secure Signing, Encryption, and Tokens for APIs and Microservices https://learning.oreilly.com/library/view/jose-with-java/9798868830563/
 * Refresh Tokens: https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
 * Spring security architecture: https://spring.io/guides/topicals/spring-security-architecture/
 * Java Cryptography: http://tutorials.jenkov.com/java-cryptography/index.html
